@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erwin Nooter Coaching</title>
+    <style>
+        /* Global styles for a clean, professional look */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #003366; /* Dark blue for professionalism */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #005588; /* Slightly lighter blue */
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #003366;
+            border-bottom: 2px solid #005588;
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        .contact-info {
+            font-weight: bold;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Erwin Nooter Coaching</h1>
+        <p>Professionele mentale coaching voor managers en bedrijven</p>
+    </header>
+
+    <nav>
+        <a href="#intro">Introductie</a>
+        <a href="#about">Over mij</a>
+        <a href="#services">Diensten</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="intro">
+        <h2>Welkom bij Erwin Nooter Coaching</h2>
+        <p>Als mentale coach, ACT-therapeut en sparringpartner help ik u met stress, negatieve gedachten, hoogsensitiviteit, duurzaam afvallen en persoonlijke groei. Mijn aanpak is praktisch, professioneel en zonder oordeel, gebaseerd op ACT-principes voor een veerkrachtig, bewust en doelgericht leven.</p>
+        <p>Ontdek balans en controle in uw leven met een gratis kennismakingssessie.</p>
+    </section>
+
+    <section id="about">
+        <h2>Over mij</h2>
+        <p>Ik ben Erwin Nooter, 58 jaar, en combineer coachende vooruitblik met therapeutisch inzicht in patronen en overtuigingen uit het verleden. Mijn stijl is praktisch, betrokken, eerlijk en niet zweverig, met ruimte voor diepgang en confrontatie in een veilige, persoonlijke setting.</p>
+        <p>Ik geloof in kleine, haalbare stappen en ondersteunende begeleiding. Geen standaardprogramma's, maar maatwerkcoaching voor werk, relaties, emoties of uzelf.</p>
+    </section>
+
+    <section id="services">
+        <h2>Diensten</h2>
+        <ul>
+            <li>Mentale coaching voor stress en negatieve gedachten</li>
+            <li>Begeleiding bij hoogsensitiviteit</li>
+            <li>Duurzaam afvallen met een mentale aanpak</li>
+            <li>Persoonlijke groei en ontwikkeling</li>
+            <li>ACT-therapie voor veerkracht en bewustzijn</li>
+            <li>Sparringpartner voor managers en teams in organisaties</li>
+        </ul>
+        <p>Geschikt voor individuen, sporters en organisaties. Neem de volgende stap in uw mentale ontwikkeling met duidelijke doelen en resultaten.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p class="contact-info">Telefoon: 06 – 41251757</p>
+        <p class="contact-info">Locatie: Veghel of online via Zoom</p>
+        <p>Neem contact op voor een gratis kennismaking en ontdek hoe ik u kan helpen.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Erwin Nooter Coaching. Alle rechten voorbehouden.
+    </footer>
+
+    <script>
+        // Simple smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+</html>
